@@ -51,7 +51,7 @@ Classic example: `lim(x→0) (tan x − sin x) / x³`. Substituting `tan x ~ x` 
 ### File tree
 
 ```
-breakpoint-math/
+breakpoint-math-skill/
 ├── SKILL.md                     # entry point: guardrails, workflow, command cheat sheet
 ├── README.md
 ├── LICENSE
@@ -81,7 +81,7 @@ The built-in variant bank is a faithful port of the original JavaScript engine, 
 - **Result: 2,484 / 2,484 matched, 0 mismatches.** Method and reproduction steps: `verification/REPORT.md`.
 
 ```bash
-cd breakpoint-math
+cd breakpoint-math-skill
 python verification/crosscheck.py
 # vectors: 2484 (q=552 a=552 c=552 h=828)
 # matched: 2484 / 2484
@@ -101,13 +101,13 @@ This package follows the standard `SKILL.md` structure and can be installed into
 In general:
 
 1. Unzip this archive.
-2. Copy the `breakpoint-math/` folder into your agent's skills directory — e.g. `~/.qoder-cn/skills/` (Windows: `%USERPROFILE%\.qoder-cn\skills\`) or `.qoder/skills/` inside a project; other agents use their own skills folder (check your agent's documentation).
+2. Copy the `breakpoint-math-skill/` folder into your agent's skills directory — e.g. `~/.qoder-cn/skills/` (Windows: `%USERPROFILE%\.qoder-cn\skills\`) or `.qoder/skills/` inside a project; other agents use their own skills folder (check your agent's documentation).
 3. Reload skills in your agent (or restart the session) if it requires it.
-4. Invoke the skill by name (`/breakpoint-math`), or just paste a problem with your reasoning — the skill triggers automatically when a request matches.
+4. Invoke the skill by name (`/breakpoint-math-skill`), or just paste a problem with your reasoning — the skill triggers automatically when a request matches.
 
 ```
 ~/.qoder-cn/skills/
-└── breakpoint-math/
+└── breakpoint-math-skill/
     ├── SKILL.md   README.md   LICENSE
     ├── scripts/   references/   assets/   verification/
 ```
@@ -210,7 +210,7 @@ MIT — see [LICENSE](LICENSE).
 - **内置**：32 个知识点（高数 17 / 线代 8 / 概率 7）、57 条常见错误规则、32 组「正确迹象」防误判规则、69 个参数化内置变式题模板（脚本渲染、可复现）。
 - **验证证据**：原始 JS 引擎产出的 2484 条样本输出与 Python 渲染器逐字符一致（q/a/c 各 552 条、提示 828 条，0 条不一致），见 `verification/REPORT.md`、`vectors.json`、`crosscheck.py`。
 - **纯 Python 标准库脚本**：无第三方依赖、不联网、不需要 API Key；诊断 / 判分 / 出题由宿主 agent 的模型完成。
-- **安装**：本包遵循标准 SKILL.md 结构，可安装到支持 folder skills 的 agent；在 Agensi 上购买后按平台方式安装（一般流程：解压 → 把 `breakpoint-math/` 复制到 agent 的 skills 目录 → 重载技能 → 调用 `/breakpoint-math` 或直接粘贴题目和思路）。
+- **安装**：本包遵循标准 SKILL.md 结构，可安装到支持 folder skills 的 agent；在 Agensi 上购买后按平台方式安装（一般流程：解压 → 把 `breakpoint-math-skill/` 复制到 agent 的 skills 目录 → 重载技能 → 调用 `/breakpoint-math-skill` 或直接粘贴题目和思路）。
 - **来源**：阿里云天池 × Qoder 高校创造力大赛 StudyHack 赛道参赛作品「断点」V11 闯关版（网页演示：https://breakpoint-math-ikvnhqhnavy.qoder.zone ，仓库：https://github.com/uy07/BreakPoint-Math ）。
 
 授权：MIT（见 [LICENSE](LICENSE)）。

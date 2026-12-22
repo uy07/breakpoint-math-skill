@@ -27,7 +27,7 @@ This package re-implements the bank in pure Python (`scripts/variants.py` + `ass
 ## Reproduce
 
 ```bash
-cd breakpoint-math
+cd breakpoint-math-skill
 python verification/crosscheck.py
 ```
 
@@ -56,4 +56,4 @@ Exit code `0` on success, `1` if any sample mismatches.
 
 ---
 
-**中文摘要**：内置变式题库的跨语言对拍验证——用原始网页版 JS 引擎对 69 个参数化变式模板（32 个知识点、221 个模板化字段）随机抽样生成 2484 条期望输出（q/a/c 各 552 条、提示 h 828 条），逐条与本包 Python 渲染器的输出比对，**2484 / 2484 完全一致，0 条不一致**。复现：`cd breakpoint-math && python verification/crosscheck.py`。
+**中文摘要**：内置变式题库的跨语言对拍验证——用原始网页版 JS 引擎对 69 个参数化变式模板（32 个知识点、221 个模板化字段）随机抽样生成 2484 条期望输出（q/a/c 各 552 条、提示 h 828 条），逐条与本包 Python 渲染器的输出比对，**2484 / 2484 完全一致，0 条不一致**。复现：`cd breakpoint-math-skill && python verification/crosscheck.py`。
