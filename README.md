@@ -8,6 +8,7 @@ Built for university students living on the edge of passing **Advanced Mathemati
 
 > Originally built as **「断点」 (BreakPoint)**, a project for the Alibaba Tianchi × Qoder University Creativity Competition (StudyHack track).
 > Live web demo: https://breakpoint-math-ikvnhqhnavy.qoder.zone · Web version source: https://github.com/uy07/BreakPoint-Math
+> Agensi listing: https://www.agensi.io/skills/breakpoint-math-skill
 
 ---
 
@@ -96,7 +97,7 @@ python verification/crosscheck.py
 
 ## Install
 
-This package follows the standard `SKILL.md` structure and can be installed into any agent that supports folder skills. If you purchased it on Agensi, follow the platform's installation instructions.
+This package follows the standard `SKILL.md` structure and can be installed into any agent that supports folder skills. If you purchased it on [Agensi](https://www.agensi.io/skills/breakpoint-math-skill), follow the platform's installation instructions.
 
 In general:
 
@@ -210,7 +211,7 @@ MIT — see [LICENSE](LICENSE).
 - **内置**：32 个知识点（高数 17 / 线代 8 / 概率 7）、57 条常见错误规则、32 组「正确迹象」防误判规则、69 个参数化内置变式题模板（脚本渲染、可复现）。
 - **验证证据**：原始 JS 引擎产出的 2484 条样本输出与 Python 渲染器逐字符一致（q/a/c 各 552 条、提示 828 条，0 条不一致），见 `verification/REPORT.md`、`vectors.json`、`crosscheck.py`。
 - **纯 Python 标准库脚本**：无第三方依赖、不联网、不需要 API Key；诊断 / 判分 / 出题由宿主 agent 的模型完成。
-- **安装**：本包遵循标准 SKILL.md 结构，可安装到支持 folder skills 的 agent；在 Agensi 上购买后按平台方式安装（一般流程：解压 → 把 `breakpoint-math-skill/` 复制到 agent 的 skills 目录 → 重载技能 → 调用 `/breakpoint-math-skill` 或直接粘贴题目和思路）。
+- **安装**：本包遵循标准 SKILL.md 结构，可安装到支持 folder skills 的 agent；在 Agensi（https://www.agensi.io/skills/breakpoint-math-skill ）上购买后按平台方式安装（一般流程：解压 → 把 `breakpoint-math-skill/` 复制到 agent 的 skills 目录 → 重载技能 → 调用 `/breakpoint-math-skill` 或直接粘贴题目和思路）。
 - **来源**：阿里云天池 × Qoder 高校创造力大赛 StudyHack 赛道参赛作品「断点」V11 闯关版（网页演示：https://breakpoint-math-ikvnhqhnavy.qoder.zone ，仓库：https://github.com/uy07/BreakPoint-Math ）。
 
 授权：MIT（见 [LICENSE](LICENSE)）。
